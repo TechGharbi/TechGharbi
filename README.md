@@ -1,8 +1,4 @@
 ## Hi there 👋, I'm Gharbi
-### I'm a Computer and software systems engineering
-
-🌱 I’m currently learning about **AI Agents** and **NLP** concepts.  
-
 ---
 
 ### 🛠️ Languages and Tools:
@@ -20,7 +16,6 @@
 
 
 
-- 🌱 I’m currently learning AI
 <!--
 **TechGharbi/TechGharbi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
